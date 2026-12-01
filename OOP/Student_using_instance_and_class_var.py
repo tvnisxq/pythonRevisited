@@ -22,3 +22,12 @@ s2 = Student("Priya", 102, 90)
 s1.display_info()
 print()
 s2.display_info()
+
+
+
+Student.college = "C-DAC Pune"
+print("\n---- After Changing College")
+
+s1.display_info()
+print()
+s2.display_info()
